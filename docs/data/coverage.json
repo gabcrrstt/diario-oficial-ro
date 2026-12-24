@@ -1,0 +1,248 @@
+{
+ "checked_at": "2026-12-24T15:58:45+00:00",
+ "cities": [
+  {
+   "territory_id": "1100015",
+   "city": "Alta Floresta D'Oeste",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100023",
+   "city": "Ariquemes",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100031",
+   "city": "Cabixi",
+   "total": null,
+   "latest": null,
+   "error": "TimeoutError"
+  },
+  {
+   "territory_id": "1100049",
+   "city": "Cacoal",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100056",
+   "city": "Cerejeiras",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100064",
+   "city": "Colorado do Oeste",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100072",
+   "city": "Corumbiara",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100080",
+   "city": "Costa Marques",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100106",
+   "city": "Guajará-mirim",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100114",
+   "city": "Jaru",
+   "total": 1399,
+   "latest": "2026-06-02"
+  },
+  {
+   "territory_id": "1100122",
+   "city": "Ji-paraná",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100130",
+   "city": "Machadinho D'Oeste",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100148",
+   "city": "Nova Brasilândia D'Oeste",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100189",
+   "city": "Pimenta Bueno",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100288",
+   "city": "Rolim de Moura",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100296",
+   "city": "Santa Luzia D'Oeste",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100304",
+   "city": "Vilhena",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100320",
+   "city": "São Miguel do Guaporé",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100338",
+   "city": "Nova Mamoré",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100346",
+   "city": "Alvorada D'Oeste",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100379",
+   "city": "Alto Alegre Dos Parecis",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100403",
+   "city": "Alto Paraíso",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100601",
+   "city": "Cacaulândia",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100700",
+   "city": "Campo Novo de Rondônia",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100809",
+   "city": "Candeias do Jamari",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100908",
+   "city": "Castanheiras",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1100924",
+   "city": "Chupinguaia",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1101005",
+   "city": "Governador Jorge Teixeira",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1101104",
+   "city": "Itapuã do Oeste",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1101203",
+   "city": "Ministro Andreazza",
+   "total": null,
+   "latest": null,
+   "error": "TimeoutError"
+  },
+  {
+   "territory_id": "1101302",
+   "city": "Mirante da Serra",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1101435",
+   "city": "Nova União",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1101450",
+   "city": "Parecis",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1101468",
+   "city": "Pimenteiras do Oeste",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1101476",
+   "city": "Primavera de Rondônia",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1101492",
+   "city": "São Francisco do Guaporé",
+   "total": null,
+   "latest": null,
+   "error": "TimeoutError"
+  },
+  {
+   "territory_id": "1101500",
+   "city": "Seringueiras",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1101609",
+   "city": "Theobroma",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1101757",
+   "city": "Vale do Anari",
+   "total": 0,
+   "latest": null
+  },
+  {
+   "territory_id": "1101807",
+   "city": "Vale do Paraíso",
+   "total": 0,
+   "latest": null
+  }
+ ]
+}
