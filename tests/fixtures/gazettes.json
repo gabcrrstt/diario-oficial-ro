@@ -1,0 +1,34 @@
+{
+ "total_gazettes": 1158,
+ "gazettes": [
+  {
+   "territory_id": "1100114",
+   "date": "2026-06-02",
+   "scraped_at": "2026-06-03T06:27:26.138608",
+   "url": "https://data.queridodiario.ok.org.br/1100114/2026-06-02/0db144f97bb3cabc5731227a7ec04f480f68cd8d.pdf",
+   "territory_name": "Jaru",
+   "state_code": "RO",
+   "excerpts": [
+    "2 de Junho de 20264\n\nDIÁRIO OFICIAL DO MUNICÍPIO\nP R E F E I T U R A  M U N I C I P A L  D E  J A R U\n\nJARU É DIAMANTE\nem transparência!\n\n<#E.G.B#31897#4#35422/>\n<#E.G.B#31896#4#35421>\n\nAVISO DE LICITAÇÃO\nPREGÃO ELETRÔNICO N° 070/PMJ/2026\n\nTIPO: MENOR PREÇO POR LOTE\n\nÓrgãos Requisitantes: Secretaria Municipal de Saúde - SEMUSA.\n\nProcesso nº 6134/PMJ/2026.\nObjeto: REGISTRO DE PREÇOS visando a futura",
+    "(LicitaNet).\nA retirada do Edital completo poderá ser efetuada gratuitamente no referido site ou no site institucional do órgão. “www.jaru.ro.gov.br”.\nInformações Complementares na Superintendência de Licitações e Contratos, sito a Rua Raimundo Cantanhede, nº. 1080, Setor 02, de segunda a \nsexta-feira, das 07h30min, às 11h30min, retornando das 13h30min, às 17h30m, exceto feriado. CONTATO: (69) 9.9349-4710"
+   ],
+   "edition": "1106",
+   "is_extra_edition": false,
+   "txt_url": "https://data.queridodiario.ok.org.br/1100114/2026-06-02/0db144f97bb3cabc5731227a7ec04f480f68cd8d.txt"
+  },
+  {
+   "territory_id": "1100114",
+   "date": "2026-06-01",
+   "scraped_at": "2026-06-01T23:12:50.427606",
+   "url": "https://data.queridodiario.ok.org.br/1100114/2026-06-01/8d9f9eb39309d25aabbe9b0366c83958b0355f3e.pdf",
+   "territory_name": "Jaru",
+   "state_code": "RO",
+   "excerpts": [
+    "B#31882#60#35406>\n\nJUSTIFICATIVA DE\n\nINEXIGIBILIDADE DE LICITAÇÃO\n\n\t A Câmara Municipal de Jaru-RO, inscrita sob o número de CNPJ: 05.705.900/0001-58, vem por meio deste Ato público, justificar a Inexigibilidade \n\nde Licitação, respaldada pelo que tange no art.74, inciso III, alínea “f”, da Lei n. 14.133/2021, o qual traz o seguinte texto:\n\n\t Art. 74. É inexigível a licitação quando inviável a competição, em especial"
+   ],
+   "edition": "1105",
+   "is_extra_edition": false,
+   "txt_url": "https://data.queridodiario.ok.org.br/1100114/2026-06-01/8d9f9eb39309d25aabbe9b0366c83958b0355f3e.txt"
+  }
+ ]
+}
