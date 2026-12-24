@@ -1,6 +1,7 @@
 """Resumo curto por diário: GitHub Models (gpt-4o-mini) com cache e fallback extrativo."""
 import json
 import re
+import sys
 import time
 import urllib.error
 import urllib.request
@@ -77,8 +78,8 @@ def summarize_all(records: list[dict], cache: dict, token: str | None,
                 continue
             except RateLimited:
                 use_ai = False
-            except Exception:
-                pass  # falha pontual: cai no extrativo
+            except Exception as e:  # falha pontual: cai no extrativo
+                print(f"IA falhou ({type(e).__name__}: {str(e)[:120]})", file=sys.stderr)
         if not cur:
             text = extractive_summary(rec["excerpts"])
             if text:

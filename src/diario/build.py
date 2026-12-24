@@ -7,7 +7,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 from . import api
-from .parse import merge, parse_gazette
+from .parse import is_letterhead, merge, parse_gazette
 from .rss import SITE, build_feed
 from .summarize import summarize_all
 from .tags import LABELS, TOPICS, tag_text
@@ -59,6 +59,8 @@ def main() -> int:
         tracked = sorted({g["territory_id"] for g in prev["gazettes"]})
 
     records = {g["id"]: g for g in prev["gazettes"]}
+    for g in records.values():
+        g["excerpts"] = [e for e in g["excerpts"] if not is_letterhead(e)]
     ok = False
     for tid in tracked:
         for topic, term in SEARCH_TERMS.items():

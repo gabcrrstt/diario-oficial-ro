@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-from diario.parse import clean_excerpt, merge, parse_gazette
+from diario.parse import clean_excerpt, is_letterhead, merge, parse_gazette
 from diario.rss import build_feed
 from diario.summarize import RateLimited, extractive_summary, summarize_all
 from diario.tags import fold, tag_text
@@ -129,3 +129,11 @@ def test_rss_feed_marks_summary_and_links_original():
     xml = build_feed("Licitação", "https://x/", [rec])
     assert "Resumo automático (IA): Aviso de pregão." in xml
     assert rec["url"] in xml and xml.startswith("<?xml")
+
+
+def test_letterhead_excerpts_are_dropped():
+    head = ("Secretário Municipal de Infraestrutura Secretária Municipal de Saúde "
+            "Secretária Municipal de Educação")
+    assert is_letterhead(head) and not is_letterhead("Aviso de licitação da Secretaria de Saúde")
+    raw = dict(FIX["gazettes"][0], excerpts=[head, "Aviso de licitação para obras."])
+    assert parse_gazette(raw)["excerpts"] == ["Aviso de licitação para obras."]

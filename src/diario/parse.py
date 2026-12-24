@@ -15,12 +15,17 @@ def gazette_id(url: str) -> str:
     return hashlib.sha1(url.encode()).hexdigest()[:12]
 
 
+def is_letterhead(text: str) -> bool:
+    """Timbre do diário (lista de secretários): casa com todos os temas e só gera ruído."""
+    return text.lower().count("secretári") >= 3
+
+
 def parse_gazette(raw: dict) -> dict:
     """Converte um item de /gazettes em registro. Excertos limpos e sem duplicatas."""
     excerpts = []
     for ex in raw.get("excerpts") or []:
         c = clean_excerpt(ex)
-        if c and c not in excerpts:
+        if c and c not in excerpts and not is_letterhead(c):
             excerpts.append(c)
     return {
         "id": gazette_id(raw["url"]),
