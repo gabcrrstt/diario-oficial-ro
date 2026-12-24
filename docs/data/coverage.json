@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T15:58:45+00:00",
+ "checked_at": "2026-12-24T16:33:21+00:00",
  "cities": [
   {
    "territory_id": "1100015",
@@ -16,9 +16,8 @@
   {
    "territory_id": "1100031",
    "city": "Cabixi",
-   "total": null,
-   "latest": null,
-   "error": "TimeoutError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100049",
@@ -179,9 +178,8 @@
   {
    "territory_id": "1101203",
    "city": "Ministro Andreazza",
-   "total": null,
-   "latest": null,
-   "error": "TimeoutError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1101302",
@@ -216,9 +214,8 @@
   {
    "territory_id": "1101492",
    "city": "São Francisco do Guaporé",
-   "total": null,
-   "latest": null,
-   "error": "TimeoutError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1101500",
