@@ -1,0 +1,9 @@
+name: probe
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -s -m 30 -A "diario-oficial-ro (github.com/gabcrrstt/diario-oficial-ro)" -w "\nHTTP %{http_code}\n" "https://api.queridodiario.ok.org.br/cities?city_name=Porto%20Velho"
+          curl -s -m 60 -A "diario-oficial-ro" "https://api.queridodiario.ok.org.br/gazettes?territory_ids=1100205&size=2&sort_by=descending_date" | head -c 1500
