@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diário Oficial RO · busca e alertas</title>
+<meta name="description" content="Busca por palavra-chave, filtros por cidade, data e tema, e feeds RSS nos diários oficiais municipais de Rondônia (dados do Querido Diário).">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Diário Oficial RO · busca e alertas">
+<meta property="og:description" content="Busque licitações, nomeações e outros atos nos diários oficiais de Rondônia. Resumos automáticos, sempre com link para o original.">
+<meta property="og:image" content="https://gabcrrstt.github.io/diario-oficial-ro/cover.png">
+<meta property="og:url" content="https://gabcrrstt.github.io/diario-oficial-ro/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Diário Oficial RO · busca e alertas">
+<meta name="twitter:image" content="https://gabcrrstt.github.io/diario-oficial-ro/cover.png">
+<link rel="alternate" type="application/rss+xml" title="Todos os diários" href="rss/todos.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Diário Oficial <span>RO</span></h1>
+  <p class="lead">Busque nos diários oficiais municipais de Rondônia e assine alertas por tema.</p>
+  <p id="status" class="status" role="status">Carregando…</p>
+</header>
+
+<main>
+  <form id="filters" role="search" autocomplete="off">
+    <input id="q" type="search" placeholder="Palavra-chave (ex.: pregão, ambulância, professor)" aria-label="Buscar">
+    <div class="row">
+      <select id="city" aria-label="Cidade"><option value="">Todas as cidades</option></select>
+      <label>De <input id="from" type="date"></label>
+      <label>Até <input id="to" type="date"></label>
+    </div>
+    <div id="chips" class="chips" role="group" aria-label="Temas"></div>
+  </form>
+  <p id="count" class="count"></p>
+  <ol id="results" class="results"></ol>
+  <button id="more" class="more" hidden>Mostrar mais</button>
+</main>
+
+<section class="info">
+  <h2>Alertas por RSS</h2>
+  <p>Um feed por tema; cole o endereço no seu leitor de RSS.</p>
+  <ul id="feeds" class="feeds"></ul>
+  <h2>Cobertura</h2>
+  <p id="coverage-note"></p>
+  <details><summary>Municípios de RO conhecidos pela API</summary><table id="coverage"></table></details>
+  <h2>Sobre os dados</h2>
+  <p>Fonte: <a href="https://queridodiario.ok.org.br/">Querido Diário</a> (Open Knowledge Brasil),
+  via <a href="https://api.queridodiario.org.br/docs">API pública</a>. Os textos são dos diários oficiais
+  de cada prefeitura; o projeto Querido Diário os publica como dados abertos
+  (<a href="https://github.com/okfn-brasil/querido-diario/blob/main/LICENSE.md">licença do projeto: MIT</a>).
+  Aqui aparecem apenas trechos, sempre com link para o PDF original.</p>
+  <p><strong>Resumos são gerados automaticamente</strong> (IA ou extração de frases) e podem conter erros.
+  Não substituem o diário oficial: confira sempre o documento original.</p>
+  <p class="foot">Código: <a href="https://github.com/gabcrrstt/diario-oficial-ro">github.com/gabcrrstt/diario-oficial-ro</a> ·
+  por <a href="https://gabcrrstt.github.io/">Gabrielly Cristine</a></p>
+</section>
+<script src="app.js"></script>
+</body>
+</html>
