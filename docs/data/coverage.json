@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25T16:47:01+00:00",
+ "checked_at": "2026-12-26T15:49:59+00:00",
  "cities": [
   {
    "territory_id": "1100015",
@@ -16,22 +16,21 @@
   {
    "territory_id": "1100031",
    "city": "Cabixi",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "HTTPError"
   },
   {
    "territory_id": "1100049",
    "city": "Cacoal",
-   "total": null,
-   "latest": null,
-   "error": "TimeoutError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100056",
    "city": "Cerejeiras",
-   "total": null,
-   "latest": null,
-   "error": "TimeoutError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100064",
@@ -90,9 +89,8 @@
   {
    "territory_id": "1100288",
    "city": "Rolim de Moura",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100296",
@@ -109,30 +107,26 @@
   {
    "territory_id": "1100320",
    "city": "São Miguel do Guaporé",
-   "total": null,
-   "latest": null,
-   "error": "TimeoutError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100338",
    "city": "Nova Mamoré",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100346",
    "city": "Alvorada D'Oeste",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100379",
    "city": "Alto Alegre Dos Parecis",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100403",
@@ -173,37 +167,32 @@
   {
    "territory_id": "1101005",
    "city": "Governador Jorge Teixeira",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1101104",
    "city": "Itapuã do Oeste",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1101203",
    "city": "Ministro Andreazza",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1101302",
    "city": "Mirante da Serra",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1101435",
    "city": "Nova União",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1101450",
@@ -226,30 +215,27 @@
   {
    "territory_id": "1101492",
    "city": "São Francisco do Guaporé",
-   "total": null,
-   "latest": null,
-   "error": "TimeoutError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1101500",
    "city": "Seringueiras",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1101609",
    "city": "Theobroma",
-   "total": null,
-   "latest": null,
-   "error": "TimeoutError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1101757",
    "city": "Vale do Anari",
    "total": null,
    "latest": null,
-   "error": "HTTPError"
+   "error": "TimeoutError"
   },
   {
    "territory_id": "1101807",
