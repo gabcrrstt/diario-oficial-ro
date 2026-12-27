@@ -1,17 +1,19 @@
 {
- "checked_at": "2026-12-26T15:49:59+00:00",
+ "checked_at": "2026-12-27T16:29:54+00:00",
  "cities": [
   {
    "territory_id": "1100015",
    "city": "Alta Floresta D'Oeste",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "HTTPError"
   },
   {
    "territory_id": "1100023",
    "city": "Ariquemes",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "HTTPError"
   },
   {
    "territory_id": "1100031",
@@ -23,20 +25,23 @@
   {
    "territory_id": "1100049",
    "city": "Cacoal",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "HTTPError"
   },
   {
    "territory_id": "1100056",
    "city": "Cerejeiras",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "TimeoutError"
   },
   {
    "territory_id": "1100064",
    "city": "Colorado do Oeste",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "HTTPError"
   },
   {
    "territory_id": "1100072",
@@ -47,14 +52,16 @@
   {
    "territory_id": "1100080",
    "city": "Costa Marques",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "HTTPError"
   },
   {
    "territory_id": "1100106",
    "city": "Guajará-mirim",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "TimeoutError"
   },
   {
    "territory_id": "1100114",
@@ -71,8 +78,9 @@
   {
    "territory_id": "1100130",
    "city": "Machadinho D'Oeste",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "TimeoutError"
   },
   {
    "territory_id": "1100148",
@@ -137,8 +145,9 @@
   {
    "territory_id": "1100601",
    "city": "Cacaulândia",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "TimeoutError"
   },
   {
    "territory_id": "1100700",
@@ -233,16 +242,14 @@
   {
    "territory_id": "1101757",
    "city": "Vale do Anari",
-   "total": null,
-   "latest": null,
-   "error": "TimeoutError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1101807",
    "city": "Vale do Paraíso",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   }
  ]
 }
