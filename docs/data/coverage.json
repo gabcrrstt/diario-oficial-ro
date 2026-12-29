@@ -1,47 +1,41 @@
 {
- "checked_at": "2026-12-27T16:29:54+00:00",
+ "checked_at": "2026-12-29T17:29:17+00:00",
  "cities": [
   {
    "territory_id": "1100015",
    "city": "Alta Floresta D'Oeste",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100023",
    "city": "Ariquemes",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100031",
    "city": "Cabixi",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100049",
    "city": "Cacoal",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100056",
    "city": "Cerejeiras",
-   "total": null,
-   "latest": null,
-   "error": "TimeoutError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100064",
    "city": "Colorado do Oeste",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100072",
@@ -52,16 +46,14 @@
   {
    "territory_id": "1100080",
    "city": "Costa Marques",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100106",
    "city": "Guajará-mirim",
-   "total": null,
-   "latest": null,
-   "error": "TimeoutError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100114",
@@ -72,15 +64,16 @@
   {
    "territory_id": "1100122",
    "city": "Ji-paraná",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "TimeoutError"
   },
   {
    "territory_id": "1100130",
    "city": "Machadinho D'Oeste",
    "total": null,
    "latest": null,
-   "error": "TimeoutError"
+   "error": "HTTPError"
   },
   {
    "territory_id": "1100148",
@@ -115,8 +108,9 @@
   {
    "territory_id": "1100320",
    "city": "São Miguel do Guaporé",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "TimeoutError"
   },
   {
    "territory_id": "1100338",
@@ -145,9 +139,8 @@
   {
    "territory_id": "1100601",
    "city": "Cacaulândia",
-   "total": null,
-   "latest": null,
-   "error": "TimeoutError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100700",
