@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-29T17:29:17+00:00",
+ "checked_at": "2026-12-31T17:27:52+00:00",
  "cities": [
   {
    "territory_id": "1100015",
@@ -64,16 +64,14 @@
   {
    "territory_id": "1100122",
    "city": "Ji-paraná",
-   "total": null,
-   "latest": null,
-   "error": "TimeoutError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100130",
    "city": "Machadinho D'Oeste",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100148",
@@ -108,9 +106,8 @@
   {
    "territory_id": "1100320",
    "city": "São Miguel do Guaporé",
-   "total": null,
-   "latest": null,
-   "error": "TimeoutError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1100338",
@@ -175,8 +172,9 @@
   {
    "territory_id": "1101104",
    "city": "Itapuã do Oeste",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "TimeoutError"
   },
   {
    "territory_id": "1101203",
@@ -211,20 +209,23 @@
   {
    "territory_id": "1101476",
    "city": "Primavera de Rondônia",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "TimeoutError"
   },
   {
    "territory_id": "1101492",
    "city": "São Francisco do Guaporé",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "HTTPError"
   },
   {
    "territory_id": "1101500",
    "city": "Seringueiras",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "HTTPError"
   },
   {
    "territory_id": "1101609",
