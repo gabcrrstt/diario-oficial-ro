@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-31T17:27:52+00:00",
+ "checked_at": "2027-01-01T17:39:28+00:00",
  "cities": [
   {
    "territory_id": "1100015",
@@ -10,8 +10,9 @@
   {
    "territory_id": "1100023",
    "city": "Ariquemes",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "TimeoutError"
   },
   {
    "territory_id": "1100031",
@@ -22,14 +23,16 @@
   {
    "territory_id": "1100049",
    "city": "Cacoal",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "HTTPError"
   },
   {
    "territory_id": "1100056",
    "city": "Cerejeiras",
-   "total": 0,
-   "latest": null
+   "total": null,
+   "latest": null,
+   "error": "HTTPError"
   },
   {
    "territory_id": "1100064",
@@ -172,9 +175,8 @@
   {
    "territory_id": "1101104",
    "city": "Itapuã do Oeste",
-   "total": null,
-   "latest": null,
-   "error": "TimeoutError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1101203",
@@ -209,23 +211,20 @@
   {
    "territory_id": "1101476",
    "city": "Primavera de Rondônia",
-   "total": null,
-   "latest": null,
-   "error": "TimeoutError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1101492",
    "city": "São Francisco do Guaporé",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1101500",
    "city": "Seringueiras",
-   "total": null,
-   "latest": null,
-   "error": "HTTPError"
+   "total": 0,
+   "latest": null
   },
   {
    "territory_id": "1101609",
